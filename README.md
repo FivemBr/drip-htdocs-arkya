@@ -1,2 +1,2 @@
-# drip-htdocs-arkya
-Imagens htdocs Drip Roleplay (hospedagem secundaria Arkya)
+# Drip Roleplay htdocs (Arkya)
+Imagens da cidade para a hospedagem secundaria.
